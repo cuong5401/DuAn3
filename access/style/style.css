@@ -224,7 +224,7 @@ nav .content {
 .services__maincontain {
       display: flex;
       margin-top: 7rem;
-      justify-content: space-between;
+      gap: 13rem
 }
 
 .services__img {
@@ -234,16 +234,81 @@ nav .content {
       border-radius: 12px;
 }
 
-.services__item-icon {
+.services__list {
+      text-align: left;
+}
+
+.services__items {
+      margin-bottom: 5.5rem;
+}
+
+.services__item {
+      display: flex;
+      padding: 2rem;
+      border-radius: 10px;
+      transition: box-shadow 0.3s linear;
+      cursor: pointer;
+}
+
+.services__item:hover {
+      box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.6);
+}
+
+.services__item:hover .services__item-icon {
       background-color: #2E80CE;
 
 }
 
-.services__item-icon img {
+.services__item:hover .services__item-icon img {
       filter: invert(0);
-      transition: filter 0.5s;
 }
 
-.services__item-icon:hover img {
+.services__item-icon {
+      margin-right: 2rem;
+      display: flex;
+      flex-shrink: 0;
+      justify-content: center;
+      align-items: center;
+      width: 60px;
+      height: 60px;
+      background-color: #EFF6FD;
+      border-radius: 50%;
+      transition: background-color .5s linear;
+}
+
+.services__item-icon img {
       filter: invert(1);
+      /* transition: filter .5s linear; */
+}
+
+.services__item-text .title {
+      margin-bottom: 0.8rem;
+      color: #10375C;
+      font-size: 1.8rem;
+      line-height: 1.5;
+      font-weight: 600;
+}
+
+.services__item-text .desc {
+      color: #575F66;
+      font-size: 1.6rem;
+      line-height: 1.75;
+}
+
+
+/**************** work ***********/
+.works {
+      background: #F6FBFF;
+      padding: 10rem 0;
+}
+
+.works__item {
+      padding: 16px;
+      background-color: #2E80CE;
+      border-radius: 4px;
+}
+
+.works__fram {
+      background-color: #FFF;
+      border-radius: 4px;
 }
