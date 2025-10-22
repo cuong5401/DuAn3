@@ -6,6 +6,7 @@
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
       <title>Document</title>
 
+      <!-- favicon connection -->
       <link rel="apple-touch-icon" sizes="57x57" href="./access/favicon/apple-icon-57x57.png">
       <link rel="apple-touch-icon" sizes="60x60" href="./access/favicon/apple-icon-60x60.png">
       <link rel="apple-touch-icon" sizes="72x72" href="./access/favicon/apple-icon-72x72.png">
@@ -24,106 +25,82 @@
       <meta name="msapplication-TileImage" content="./access/favicon/ms-icon-144x144.png">
       <meta name="theme-color" content="#ffffff">
 
+      <!-- link font SORA -->
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap" rel="stylesheet">
+
+      <!-- reset css-->
       <link rel="stylesheet" href="./access/style/reset.css">
+
+      <!-- style css -->
       <link rel="stylesheet" href="./access/style/style.css">
 </head>
 
 <body>
-      <table class="table1">
-            <tr>
-                  <td colspan="6">Time table</td>
-            </tr>
-            <tr>
-                  <td rowspan="6">Hours</td>
-                  <td>Mon</td>
-                  <td>Tue</td>
-                  <td>Wed</td>
-                  <td>Thu</td>
-                  <td>Fri</td>
-            </tr>
-            <tr>
-                  <td>Sciense</td>
-                  <td>Maths</td>
-                  <td>Science</td>
-                  <td>Maths</td>
-                  <td>arts</td>
-            </tr>
-            <tr>
-                  <td>social</td>
-                  <td>History</td>
-                  <td>English</td>
-                  <td>Social</td>
-                  <td>Sport</td>
-            </tr>
-            <tr>
-                  <td colspan="5">Lunch</td>
-            </tr>
-            <tr>
-                  <td>Science</td>
-                  <td>Maths</td>
-                  <td>Science</td>
-                  <td>Maths</td>
-                  <td rowspan="2">Project</td>
-            </tr>
-            <tr>
-                  <td>Social</td>
-                  <td>History</td>
-                  <td>English</td>
-                  <td>Social</td>
-            </tr>
-      </table>
+      <div id="top" class="top-nav"></div>
+      <nav class="nav">
+            <div class="content">
+                  <a href="#top" class="logo">
+                        <img src="./access/img/logo.svg" alt="">
+                        <img src="./access/img/logo_2.svg" alt="">
+                  </a>
+                  <ul class="nav-list">
+                        <li class="nav-item"><a href="#!">Home</a></li>
+                        <li class="nav-item"><a href="#!">Services</a></li>
+                        <li class="nav-item"><a href="#!">About</a></li>
+                        <li class="nav-item"><a href="#!">Doctors</a></li>
+                  </ul>
+                  <div class="nav-act">
+                        <div class="log-in">Log In</div>
+                        <div class="sign-up btn">Sign Up</div>
+                  </div>
+            </div>
+      </nav>
+      <div class="hero">
+            <div class="content">
+                  <div class="hero__text">
+                        <h1 class="hero__text-title">Exceptional dental care for all ages.</h1>
+                        <p class="hero__text-desc">Exceptional dental care for all ages. Your great smile begins with a
+                              great dentist.</p>
+                        <div class="hero__text-contact">
+                              <div class="btn">Book Online</div>
+                              <span class="tell">or call (123) 456-7890</span>
+                        </div>
+                  </div>
+                  <div class="hero__img">
+                        <img src="./access/img/hero1.svg" alt="" class="hero__img-big">
+                        <img src="./access/img/hero2.svg" alt="" class="hero__img-small">
+                  </div>
+            </div>
+      </div>
 
-      <hr>
+      <main class="main">
+            <div class="services">
+                  <div class="content">
+                        <h2 class="sub-title">Our services</h2>
+                        <p class="sub-desc">Exceptional dental care for all ages. Your great smile begins with a great
+                              dentist.</p>
+                        <div class="services__maincontain">
+                              <img class="services__img" src="./access/img/services.svg" alt="">
+                              <div class="services__list">
+                                    <ul class="services__items">
+                                          <li class="services__item">
+                                                <div class="services__item-icon">
+                                                      <img src="./access/img/tooth.svg" alt="">
+                                                </div>
+                                                Oral Surgery
+                                          </li>
+                                          <li class="services__item">Wisdom Teeth Removal</li>
+                                          <li class="services__item">Preventative Dentistry</li>
+                                    </ul>
+                                    <div class="btn">All Services</div>
+                              </div>
+                        </div>
+                  </div>
+            </div>
 
-      <table class="table2" title="table 2">
-            <tbody>
-                  <tr>
-                        <td rowspan="3" title="Day">Day</td>
-                        <td colspan="3">Seminar</td>
-                  </tr>
-                  <tr>
-                        <td colspan="2">Schedule</td>
-                        <td colspan="2" rowspan="2">Topic</td>
-
-                  </tr>
-                  <tr>
-                        <td>Begin</td>
-                        <td>End</td>
-                  </tr>
-                  <tr>
-                        <td rowspan="2">Monday</td>
-                        <td rowspan="2">8:00 am</td>
-                        <td rowspan="2">5:00 pm</td>
-                        <td>Introduction to XML</td>
-                  </tr>
-                  <tr>
-                        <td>Validity: DTD and Relax NG</td>
-                  </tr>
-                  <tr>
-                        <td rowspan="4">Tuesday</td>
-                        <td>8:00 am</td>
-                        <td>11:00 am</td>
-                        <td rowspan="2">XPath</td>
-                  </tr>
-                  <tr>
-                        <td rowspan="2">11:00 am</td>
-                        <td rowspan="2">2:00 Pm</td>
-                  </tr>
-                  <tr>
-                        <td rowspan="2">XSL Transformations</td>
-                  </tr>
-                  <tr>
-                        <td>8:00 am</td>
-                        <td>11:00 am</td>
-                  </tr>
-                  <tr>
-                        <td>Wednesday</td>
-                        <td>8:00 am</td>
-                        <td>12:00 pm</td>
-                        <td>XSL Formatting Objects</td>
-                  </tr>
-            </tbody>
-      </table>
+      </main>
 
 </body>
 
